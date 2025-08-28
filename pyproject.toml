@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "runway-api"
+version = "0.1.0"
+description = "Runway ML connector for AI Mesh platform"
+authors = ["AI Mesh <dev@aimesh.com>"]
+packages = [{include = "runway_api", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.104.0"
+uvicorn = "^0.24.0"
+pydantic = "^2.5.0"
+httpx = "^0.25.0"
+python-multipart = "^0.0.6"
+python-dotenv = "^1.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.0"
+pytest-asyncio = "^0.21.0"
+black = "^23.0.0"
+isort = "^5.12.0"
+flake8 = "^6.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
